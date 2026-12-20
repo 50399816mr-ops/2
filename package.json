@@ -1,0 +1,43 @@
+{
+  "name": "master-leader-inventory",
+  "version": "1.0.0",
+  "description": "نظام إدارة المخازن والمبيعات والموردين - Master-Leader (Offline Desktop App)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "author": "MASTER LEADER MRB",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.masterleadermrb.inventory",
+    "productName": "MasterLeaderInventory",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "package.json",
+      "manifest.webmanifest",
+      "icon.svg",
+      "sw.js",
+      "xlsx.full.min.js"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "MasterLeaderInventory-Portable-${version}.exe"
+    }
+  }
+}
